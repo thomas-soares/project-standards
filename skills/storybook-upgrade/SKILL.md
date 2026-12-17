@@ -9,6 +9,6 @@ To upgrade Storybook, read the upgrade guide in full: https://storybook.js.org/d
 
 Never run `create storybook` here: it installs Storybook in a project without one, and on top of an installed Storybook it mixes versions.
 
-The upgrade goes one major version at a time: from Storybook 9, run `npx storybook@10 upgrade` first, then the upgrade to 11.0. From an older version, first run the upgrade of each major in between, such as `npx storybook@9 upgrade` from Storybook 8. Stop only when the installed `storybook` is 11.0 or later.
+The upgrade goes one major version at a time: from Storybook 9, run `pnpm dlx storybook@10 upgrade` first, then the upgrade to 11.0. From an older version, first run the upgrade of each major in between, such as `pnpm dlx storybook@9 upgrade` from Storybook 8. Stop only when the installed `storybook` is 11.0 or later.
 
 Keep the files the upgrade adds, such as the Storybook agent skills and `skills-lock.json`: they are part of the upgrade.

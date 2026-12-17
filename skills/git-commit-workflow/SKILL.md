@@ -11,8 +11,9 @@ description: >-
 ## Hard Guardrails
 
 1. **Explicit request only:** Never create a commit unless the user explicitly asks to commit.
-2. **Push only by request:** Never run `git push` unless the user explicitly asks and the repository instructions permit it.
-3. **Markdown files eligible for commits:**
+2. **Repository target:** When the user asks for a commit without naming a repository, target the repository associated with the current session. Use another repository only when the user explicitly names it.
+3. **Push only by request:** Never run `git push` unless the user explicitly asks and the repository instructions permit it.
+4. **Markdown files eligible for commits:**
    - `README.md`, `AGENTS.md`, and `SKILL.md` may be staged and committed when they are part of the requested change.
    - Keep other `.md` files (including plans and notes) out of commits unless the user explicitly requests them.
    - Never add `.agents/` to `.gitignore`.

@@ -7,10 +7,14 @@ This folder gathers standards and skills intended to be reused when starting oth
 - Write source code, identifiers (including variable, function, and type names), and technical comments in English. User-facing text such as labels and messages may use the language selected for the product.
 - Do not mention development phases, stages, challenges, or similar planning terms in commits, README files, or other repository content unless the user explicitly requests it.
 - Do not create commits unless explicitly requested. Do not push unless explicitly requested and permitted by the target repository's instructions.
+- When adding the first real file to a directory tracked only by `.gitkeep`, remove that placeholder in the same change. Keep `.gitkeep` only in intentionally empty directories that need to exist in version control.
+- Use pnpm exclusively for JavaScript and TypeScript package management, scripts, scaffolding, and local CLI tools. Do not pin a specific pnpm version. Add the standard `preinstall` guard `npx only-allow pnpm` to each JavaScript and TypeScript project. That `npx` invocation belongs only in the automatic guard; never run `npx` manually.
 
 ## Reusable Skills
 
 Stack-specific and reusable development skills are collected in `skills/`. Select the skills relevant to the current project rather than applying every stack's conventions at once.
+
+Use shared skills and guidance as the source of truth. Do not copy general standards or skills into repository-local agent folders when the shared version is available; reference the shared material instead. Keep local files when a project tool explicitly requires or generates them, or when they contain genuinely project-specific guidance.
 
 ## Standards to Refine
 
