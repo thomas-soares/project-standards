@@ -5,7 +5,29 @@ Reusable engineering guidance and agent skills for consistent software developme
 ## Contents
 
 - `AGENTS.md` contains cross-project standards and explains how to apply the material here.
-- `skills/` contains reusable skill guides for frontend architecture, UI practices, testing, TypeScript, and other development workflows.
+- `skills/` contains reusable guidance for development workflows.
+
+## Skills
+
+- `async-ui-states`: Define loading, error, empty, success, and mutation feedback states for async views.
+- `component-docs`: Find existing Storybook components, props, and usage before building or reusing UI.
+- `deploy-with-vercel`: Deploy frontend and web projects through the authenticated Vercel CLI.
+- `form-rhf-zod`: Build accessible, typed forms with React Hook Form and Zod.
+- `frontend-architecture`: Organize Next.js features, routes, and UI boundaries.
+- `git-commit-workflow`: Create atomic, scoped Conventional Commits when requested.
+- `nextjs-project-bootstrap`: Scaffold Next.js projects with the shared stack and setup conventions.
+- `pnpm-standard`: Use pnpm exclusively for JavaScript and TypeScript tooling.
+- `shared-skill-workflow`: Keep reusable skills in this repo and synchronized with the global Codex copy.
+- `state-and-data-fetching`: Separate server data in TanStack Query from UI state in Zustand.
+- `storybook-setup`: Configure an existing Storybook project and its component stories.
+- `storybook-upgrade`: Upgrade Storybook projects between supported major versions.
+- `test-stories`: Run Storybook story tests, including accessibility checks.
+- `testing-coverage-standard`: Write behavior-focused tests and maintain useful coverage.
+- `typescript-conventions`: Apply strict TypeScript, naming, import, and readability conventions.
+- `ui-a11y-mobile-first`: Build accessible, mobile-first interfaces with consistent Tailwind sizing.
+- `ui-component-pattern`: Create reusable custom Tailwind components with colocated stories and tests.
+- `ui-review`: Review changed or selected components in a rendered Storybook view.
+- `write-stories`: Write Storybook stories with appropriate states, interactions, and mocks.
 
 Treat the guidance as a starting point and apply stack-specific skills only when relevant to the repository.
 
@@ -20,3 +42,5 @@ For each task, inspect the repository's instructions and available skills, then 
 For forms in React projects, inspect existing patterns and dependencies. Prefer React Hook Form together with the project's validation standard (such as Zod) when compatible with the form and project.
 
 When adding the first real file to a directory tracked only by `.gitkeep`, remove that placeholder in the same change. Keep `.gitkeep` only in intentionally empty directories that need to exist in version control.
+
+For frontend and web projects, prefer Vercel as the default hosting platform when compatible with the project and no alternative is requested. This preference does not authorize linking a repository, creating a Vercel project, or deploying; do those only when the user explicitly asks to publish or deploy. When deployment is requested, use the shared `deploy-with-vercel` skill and its authenticated Vercel CLI workflow. Deploying directly from the working tree does not require a Git push; a deployment request alone never authorizes a commit or push. Set up automatic deployments on Git pushes only when the user requests them.
