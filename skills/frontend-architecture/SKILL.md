@@ -34,6 +34,10 @@ src/
 3. **Feature isolation:** Features may import from `components/ui/` and `lib/`. Avoid deep imports into another feature's internal files; expose an explicit public surface if cross-feature sharing is required.
 4. **Co-location:** Keep a component's stories, tests, and local sub-components next to it rather than scattering them into distant root folders.
 
+## Route Naming
+
+- Name URL paths, route segments, and dynamic route parameters in English, regardless of the product's display language. Keep localized wording in page content, labels, and messages rather than in the URL. For example, use `/clinical-history` and `[patientId]` even when the interface is in Portuguese.
+
 ## Server vs. Client Components
 
 - Default to **Server Components** in `src/app/`.

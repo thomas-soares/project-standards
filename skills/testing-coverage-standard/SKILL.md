@@ -30,6 +30,12 @@ Configure coverage (`@vitest/coverage-v8`) to measure real application code and 
   - `src/app/**/layout.tsx`, `src/app/**/loading.tsx`, `src/app/**/error.tsx` (thin framework wrappers unless they contain real logic)
   - Generated files (e.g., generated DB types)
 
+## Coverage Threshold
+
+- Maintain at least **80% coverage for new or changed production code**. For Vitest, enforce at least 80% line coverage and, where practical, 80% branch coverage on the changed code. Track function and statement coverage as additional diagnostics rather than treating four separate percentages as the industry definition of coverage.
+- Enforce the threshold on changed code or the changed files whenever the toolchain supports it. If the existing project-wide baseline is below 80%, record and preserve that baseline, enforce the target on new or changed code, and raise the overall threshold progressively.
+- Do not count generated code or exclude business logic to reach the target. Do not add shallow tests solely to raise coverage; assertions must verify behavior and meaningful outcomes.
+
 ## Verification Rule
 
 - Run `pnpm test` (or `pnpm test:coverage`) after changes to verify all tests pass and check uncovered branches on critical logic.

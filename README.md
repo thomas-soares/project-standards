@@ -11,7 +11,7 @@ Reusable engineering guidance and agent skills for consistent software developme
 
 - `async-ui-states`: Define loading, error, empty, success, and mutation feedback states for async views.
 - `component-docs`: Find existing Storybook components, props, and usage before building or reusing UI.
-- `deploy-with-vercel`: Deploy frontend and web projects through the authenticated Vercel CLI.
+- `deploy-with-vercel`: Deploy frontend and web projects, and connect Git pushes to automatic Vercel deployments.
 - `form-rhf-zod`: Build accessible, typed forms with React Hook Form and Zod.
 - `frontend-architecture`: Organize Next.js features, routes, and UI boundaries.
 - `git-commit-workflow`: Create atomic, scoped Conventional Commits when requested.
@@ -43,4 +43,4 @@ For forms in React projects, inspect existing patterns and dependencies. Prefer 
 
 When adding the first real file to a directory tracked only by `.gitkeep`, remove that placeholder in the same change. Keep `.gitkeep` only in intentionally empty directories that need to exist in version control.
 
-For frontend and web projects, prefer Vercel as the default hosting platform when compatible with the project and no alternative is requested. This preference does not authorize linking a repository, creating a Vercel project, or deploying; do those only when the user explicitly asks to publish or deploy. When deployment is requested, use the shared `deploy-with-vercel` skill and its authenticated Vercel CLI workflow. Deploying directly from the working tree does not require a Git push; a deployment request alone never authorizes a commit or push. Set up automatic deployments on Git pushes only when the user requests them.
+For frontend and web projects, prefer Vercel as the default hosting platform when compatible with the project and no alternative is requested. This preference does not authorize linking a repository, creating a Vercel project, or deploying; do those only when the user explicitly asks to publish or deploy. For every Git-hosted project deployed to Vercel, connect and verify the Git provider integration so pushes to the production branch create production deployments and pushes to other branches create preview deployments. This is part of the deployment setup and does not require a separate request. A deployment request does not authorize the agent to commit or push code. If provider permissions are missing, ask the user only to grant the required app access.
