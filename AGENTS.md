@@ -15,7 +15,7 @@ This folder gathers standards and skills intended to be reused when starting oth
 
 ## Reusable Skills
 
-Stack-specific and reusable development skills are collected in `skills/`. Select the skills relevant to the current project rather than applying every stack's conventions at once.
+Stack-specific and reusable development skills are collected in categorized subfolders under `skills/`. Select the skills relevant to the current project rather than applying every stack's conventions at once. Keep backend guidance under `skills/backend/`, with separate areas for NestJS, Python, .NET, and framework-agnostic backend practices as those skills are added.
 
 Use shared skills and guidance as the source of truth. Do not copy general standards or skills into repository-local agent folders when the shared version is available; reference the shared material instead. Keep local files when a project tool explicitly requires or generates them, or when they contain genuinely project-specific guidance.
 
