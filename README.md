@@ -13,6 +13,7 @@ Reusable engineering guidance and agent skills for consistent software developme
 - `component-docs`: Find existing Storybook components, props, and usage before building or reusing UI.
 - `deploy-with-vercel`: Deploy frontend and web projects, and connect Git pushes to automatic Vercel deployments.
 - `form-rhf-zod`: Build accessible, typed forms with React Hook Form and Zod.
+- `high-conversion-landing-pages`: Plan and build conversion-focused lead-generation pages with SEO/AEO/GEO and measurement.
 - `frontend-architecture`: Organize Next.js features, routes, and UI boundaries.
 - `git-commit-workflow`: Create atomic, scoped Conventional Commits when requested.
 - `nextjs-project-bootstrap`: Scaffold Next.js projects with the shared stack and setup conventions.
